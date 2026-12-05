@@ -7,9 +7,11 @@
     {
       "type": "piped",
       "url": "https://pipedapi.ducks.party"
+    },
+    {
+      "type": "invidious",
+      "url": "https://yt.chocolatemoo53.com"
     }
   ],
-  "streams": [
-    "https://poketube.fun/api/video/download?v={id}&q=18"
-  ]
+  "streams": []
 }
