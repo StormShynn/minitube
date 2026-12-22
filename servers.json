@@ -2,11 +2,15 @@
   "servers": [
     {
       "type": "piped",
-      "url": "https://api.piped.private.coffee"
+      "url": "https://pipedapi.ducks.party"
     },
     {
       "type": "piped",
-      "url": "https://pipedapi.ducks.party"
+      "url": "https://api.piped.private.coffee"
+    },
+    {
+      "type": "invidious",
+      "url": "https://yt.chocolatemoo53.com"
     }
   ],
   "streams": []
