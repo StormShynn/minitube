@@ -2,6 +2,10 @@
   "servers": [
     {
       "type": "piped",
+      "url": "https://pipedapi.ducks.party"
+    },
+    {
+      "type": "piped",
       "url": "https://api.piped.private.coffee"
     }
   ],
